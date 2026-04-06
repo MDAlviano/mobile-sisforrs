@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="my_primary">#03A9F4</color>
+    <color name="my_text">#333333</color>
+    <color name="my_hint">#D3D3D3</color>
+</resources>

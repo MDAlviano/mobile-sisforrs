@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sdrumahsakit" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/my_primary</item>
+         <item name="android:textColorPrimary">@color/my_text</item>
+         <item name="android:textColorHint">@color/my_hint</item>
+    </style>
+
+    <style name="Theme.Sdrumahsakit" parent="Base.Theme.Sdrumahsakit" />
+</resources>
