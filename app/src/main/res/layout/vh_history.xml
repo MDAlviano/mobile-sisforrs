@@ -24,7 +24,7 @@
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
-            android:id="@+id/tvDisease"
+            android:id="@+id/tvDiagnosa"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -37,7 +37,7 @@
             app:layout_constraintTop_toTopOf="@id/iconPoli" />
 
         <TextView
-            android:id="@+id/tvDate"
+            android:id="@+id/tvDateAndPoli"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -47,7 +47,7 @@
             android:textSize="14sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toEndOf="@id/iconPoli"
-            app:layout_constraintTop_toBottomOf="@id/tvDisease" />
+            app:layout_constraintTop_toBottomOf="@id/tvDiagnosa" />
 
         <com.google.android.material.divider.MaterialDivider
             android:id="@+id/divider"
@@ -57,7 +57,7 @@
             app:layout_constraintTop_toBottomOf="@id/iconPoli" />
 
         <TextView
-            android:id="@+id/tvId"
+            android:id="@+id/tvIdKunjungan"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
@@ -78,7 +78,7 @@
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="@id/tvId" />
+            app:layout_constraintTop_toTopOf="@id/tvIdKunjungan" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 </com.google.android.material.card.MaterialCardView>
